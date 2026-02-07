@@ -43,7 +43,7 @@
     "tauri-apps.tauri-vscode", // Tauri
     "wayou.vscode-todo-highlight", // TODO Highlight
     "johnsoncodehk.vscode-tsconfig-helper", // TSConfig Helper
-    "pflannery.vscode-versionlens", // Version Lens
+    "legalfina.npm-version-lens", // Version Lens
     "vitest.explorer", // Vitest
     "Vue.volar", // Vue
     "WakaTime.vscode-wakatime" // WakaTime
